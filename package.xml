@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>3D Printer on Demand</name>
+  <description>See a 3D print price for your FreeCAD part, with printability checks. Sends the part to 3dprinterondemand.com. Made in the USA.</description>
+  <version>1.0.0</version>
+  <date>2026-12-25</date>
+  <maintainer email="quotes@3dprinterondemand.com">Stratford Wood Works LLC</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <url type="website">https://3dprinterondemand.com</url>
+  <url type="repository" branch="main">https://github.com/AFontana77/3DPrinterOnDemand-FreeCAD</url>
+  <icon>Resources/icons/printer_on_demand.svg</icon>
+
+  <content>
+    <workbench>
+      <name>3D Printer on Demand</name>
+      <classname>PrinterOnDemandWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <freecadmin>1.0.0</freecadmin>
+      <tag>3d printing</tag>
+      <tag>quote</tag>
+    </workbench>
+  </content>
+
+</package>
